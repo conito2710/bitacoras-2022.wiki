@@ -7,7 +7,7 @@ El objetivo de la creación de este nodo era pasar el test de manejo donde debí
 
 ***
 
-# ¿Cómo se abordo el desafío?
+# Cómo se abordo el desafío
 
 A raiz de los resultados obtenidos en el desafio anterior ya se tenia el mapeo listo de antemano, solo se cambiaban los parametros, lo que restaba hacer era publicar en las ruedas, que siguiendo las indicaciones dadas en la clase se pudo realizar sin mayores complicaciones, el robot se mapeo de la siguiente manera, el eje y del analogico izquierdo determinaba la velocidad de avance/retroceso del duckiebot, el eje x del analogico derecho determinaba la velocidad angular del duckiebot y B activaba el freno de emergencia, se cambiaron los parametros tal que las velocidades fuesen comodas de usar y se puso el duckiebot a prueba en el test de manejo.
 
